@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+body {
+  width: 100%;
+  background-color: #1f2123;
+}
+
+section {
+  width: 100%;
+}
+
+.p-text {
+  color: white;
+}
