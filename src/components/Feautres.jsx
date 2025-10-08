@@ -53,7 +53,7 @@ export default function Feautres() {
           </div>
         </div>
 
-        {/* ✅ Second Row */}
+        {/* Second Row */}
         <div className="wrapper1 max-w-[950px] mx-auto px-4 flex flex-wrap justify-center items-start gap-8 border-b border-[#363839] pb-12">
           <div className="wrap-1 max-w-[270px] w-full sm:w-auto text-center sm:text-left">
             <h4 className="text-white font-medium text-lg flex flex-col sm:flex-row items-center sm:justify-start gap-3">
